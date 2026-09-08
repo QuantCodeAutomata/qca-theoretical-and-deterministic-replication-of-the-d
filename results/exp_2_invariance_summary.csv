@@ -1,0 +1,5 @@
+Method,Duplication,Leverage,Polico
+EW,✗,✗,✗
+ERC,✗,✓,✗
+MV,✓,✗,✗
+MDP,✓,✓,✓

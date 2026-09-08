@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.so
+.env
+.venv/
+venv/
+.DS_Store
+*.log
+# Keep synthetic pipeline outputs; exclude raw live API dumps
+*.parquet
+!results/*.parquet
+!data/*.parquet
